@@ -1,9 +1,5 @@
 name: Deploy to NuxtHub
-on: 
-  push:
-    branches: 
-      - main
-
+on: push
 
 jobs:
   deploy:
@@ -34,6 +30,4 @@ jobs:
       - name: Build & Deploy to NuxtHub
         uses: nuxt-hub/action@v2
         with:
-          project-key: mahamfitness-x3kp
-        env:
-          NODE_OPTIONS: --max-old-space-size=4096
+          project-key: studio-diff-rep-13in
